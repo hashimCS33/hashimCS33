@@ -15,7 +15,7 @@
 ## About Me
 
 - Computer Science graduate.
-- College of Computer Science and Mathematics, University of Kufa.
+- College of Computer Science 
 - Graduation Academic Year: 2025-2026.
 - Passionate about backend development and application security.
 - Currently developing a Multi-Tenant Inventory Management System.
