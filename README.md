@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:0077b6&height=200&section=header&text=Dev%20Hashim&fontSize=50&fontColor=ffffff&desc=.NET%20Backend%20Developer&descAlignY=75" width="100%"/>
 
 ![Backend](https://img.shields.io/badge/Backend-Developer-0077B6?style=for-the-badge)
-![Location](https://img.shields.io/badge/Najaf-Iraq-161B22?style=for-the-badge)
+![Location](https://img.shields.io/badge/Location-Iraq-161B22?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Open%20to-Work-2EA043?style=for-the-badge)
 
 **ASP.NET Core • Backend Development • Software Architecture**
