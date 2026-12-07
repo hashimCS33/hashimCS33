@@ -1,17 +1,19 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:023e8a,100:0077b6&height=220&section=header&text=Hashim%20%7C%20.NET%20Developer&fontSize=42&fontColor=ffffff&desc=Building%20Secure%20and%20Scalable%20Software&descAlignY=75&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:023e8a,100:0077b6&height=240&section=header&text=Dev%20Hashim&fontSize=65&fontColor=ffffff&desc=The%20Code%20Architect&descAlignY=75&descSize=24" width="100%"/>
 
-# Building Software That Solves Real Business Problems
+# Think. Design. Build.
 
-**Backend Development • Software Architecture • Application Security**
+**.NET Backend Developer | Software Engineering | Creator of CodeHash**
+
+Turning Business Problems into Software Solutions.
 
 ![Location](https://img.shields.io/badge/Location-Iraq-0077B6?style=for-the-badge)
-![Available](https://img.shields.io/badge/Available_for-Work_%26_Projects-2EA043?style=for-the-badge)
-![Focus](https://img.shields.io/badge/Focus-.NET_Backend-512BD4?style=for-the-badge)
+![Status](https://img.shields.io/badge/Open_to-Work_%26_Projects-2EA043?style=for-the-badge)
+![Focus](https://img.shields.io/badge/Focus-Software_Engineering-512BD4?style=for-the-badge)
 
-[![Email](https://img.shields.io/badge/Let's_Work_Together-0077B6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hashiemjaleel44@gmail.com)
+[![Contact](https://img.shields.io/badge/Let's_Work_Together-0077B6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hashiemjaleel44@gmail.com)
 
 </div>
 
@@ -19,40 +21,42 @@
 
 ## About Me
 
-I'm a Computer Science graduate and .NET Backend Developer based in Iraq.
+I'm Hashim, a Computer Science graduate and .NET Backend Developer based in Iraq.
 
-My focus is building maintainable, secure, and business-oriented backend systems using ASP.NET Core and SQL Server.
+I am passionate about building reliable, maintainable, and secure software that solves real business problems.
 
-I combine software engineering principles with AI-assisted development while prioritizing code understanding, security, and quality.
+My approach combines backend development, software engineering principles, and AI-assisted workflows with human oversight and continuous learning.
 
 - B.Sc. in Computer Science — 2025–2026
-- Focused on backend development and software engineering
-- Interested in SaaS products and enterprise applications
-- Open to employment, freelance projects, and business collaborations
+- Backend Development & Software Architecture
+- Business Applications & SaaS Products
+- Application Security & Data Integrity
+- Creator of the CodeHash initiative
+- Available for employment and freelance opportunities
 
 ---
 
 ## What I Can Build
 
-| Service | Description |
+| Solutions | Technologies & Capabilities |
 |---|---|
-| Backend Development | REST APIs and business application backends |
-| Database Development | SQL Server, relational database design and EF Core |
-| Authentication Systems | ASP.NET Identity, JWT, RBAC and 2FA |
-| Business Management Systems | Inventory, products, warehouses and task management |
-| SaaS Development | Multi-tenant application foundations |
-| Software Architecture | Layered and Clean Architecture development |
+| Backend Systems | ASP.NET Core, REST APIs |
+| Business Applications | Inventory, warehouses and management systems |
+| Database Solutions | SQL Server, EF Core, LINQ |
+| Authentication Systems | Identity, JWT, RBAC, 2FA |
+| SaaS Applications | Multi-tenant backend foundations |
+| Software Integration | REST API development and integration |
 
 ---
 
-## Technical Expertise
+## Technology Stack
 
-### Backend & Languages
+### Backend Development
 
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![ASP.NET](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge)
-![REST](https://img.shields.io/badge/REST_API-0077B6?style=for-the-badge)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge)
+![REST API](https://img.shields.io/badge/REST_API-0077B6?style=for-the-badge)
 
 ### Database & Data Access
 
@@ -63,11 +67,11 @@ I combine software engineering principles with AI-assisted development while pri
 ### Authentication & Security
 
 ![Identity](https://img.shields.io/badge/ASP.NET_Identity-512BD4?style=for-the-badge)
-![JWT](https://img.shields.io/badge/JWT-161B22?style=for-the-badge&logo=jsonwebtokens)
+![JWT](https://img.shields.io/badge/JWT-161B22?style=for-the-badge)
 ![RBAC](https://img.shields.io/badge/RBAC-0077B6?style=for-the-badge)
-![2FA](https://img.shields.io/badge/Two_Factor_Authentication-2EA043?style=for-the-badge)
+![2FA](https://img.shields.io/badge/2FA-2EA043?style=for-the-badge)
 
-### Architecture & Engineering
+### Architecture & Design
 
 ![OOP](https://img.shields.io/badge/OOP-161B22?style=for-the-badge)
 ![DI](https://img.shields.io/badge/Dependency_Injection-0077B6?style=for-the-badge)
@@ -78,8 +82,8 @@ I combine software engineering principles with AI-assisted development while pri
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-![VS](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge)
-![VSCode](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 
@@ -87,111 +91,118 @@ I combine software engineering principles with AI-assisted development while pri
 
 ## Featured Projects
 
-### CodeVerse Trade
-
-![Status](https://img.shields.io/badge/Status-Product_Design-orange?style=flat-square)
-![Type](https://img.shields.io/badge/Type-Business_SaaS-0077B6?style=flat-square)
-
-A commercial SaaS product under development, designed for wholesale businesses and inventory management.
-
-**Planned capabilities:**
-
-- Multi-tenant business management
-- Sales and purchase invoices
-- Warehouse and inventory management
-- Customer receivables and supplier payables
-- Separate IQD and USD financial ledgers
-- Role-based access control
-- Arabic RTL user experience
-
-**Planned stack:** ASP.NET Core, React, TypeScript, SQL Server.
-
----
-
-### InventorySaaS
+### TradeCore — Business Management SaaS
 
 ![Status](https://img.shields.io/badge/Status-In_Development-orange?style=flat-square)
+![Architecture](https://img.shields.io/badge/Architecture-Multi_Tenant-0077B6?style=flat-square)
 
-A multi-tenant inventory management REST API.
+**Smart Inventory. Better Business.**
 
-**Core features:**
+A multi-tenant inventory system evolving into a business management platform designed for wholesale companies.
+
+**Implemented capabilities:**
 
 - Product and warehouse management
 - Tenant-scoped data access
-- Stock balances and movement history
+- Stock balances and movement tracking
 - Warehouse-to-warehouse transfers
 - Database transactions
-- Relational database constraints
-- Controller, Service and Repository layers
+- Relational data integrity
+- Layered REST API architecture
 
-[View Source Code](https://github.com/hashimCS33/InventorySaaS)
+**Product roadmap:**
+
+- Sales and purchase invoices
+- Customer and supplier financial ledgers
+- Multi-currency management (IQD / USD)
+- Authentication and role-based access control
+- Modern Arabic RTL dashboard
+- Automated testing and security reviews
+
+**Backend:** C# · ASP.NET Core · SQL Server · EF Core
+
+**Planned Frontend:** React · TypeScript · Tailwind CSS
+
+[![Repository](https://img.shields.io/badge/View_Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/hashimCS33/InventorySaaS)
 
 ---
 
-### School Management — Clean Architecture
+### School Management System
 
 ![Status](https://img.shields.io/badge/Status-Learning_Project-0077B6?style=flat-square)
 
-A practical project exploring maintainable backend architecture.
+A practical backend project exploring Clean Architecture and maintainable software design.
 
-**Technologies and concepts:**
+**Technologies & Concepts:**
 
 - Clean Architecture
-- CQRS and MediatR
+- CQRS
+- MediatR
 - AutoMapper
 - FluentValidation
 - Pipeline Behaviors
 - Global Exception Handling
-- ASP.NET Core Web API
 
-[View Source Code](https://github.com/hashimCS33/ShoolMangementCleanArchitecture)
+[![Repository](https://img.shields.io/badge/View_Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/hashimCS33/ShoolMangementCleanArchitecture)
 
 ---
 
-## CodeVerse Initiative
+## CodeHash — Engineering Initiative
 
-An independent software engineering initiative focused on exploring AI-assisted software development and building real business products.
+<div align="center">
 
-**Engineering workflow:**
+### CODEHASH
 
-Requirements → Architecture → UI/UX → Development → Security → Performance → QA
+**Build with Purpose. Engineer with Quality.**
 
-**Core principles:**
+![Engineering](https://img.shields.io/badge/Software-Engineering-0077B6?style=for-the-badge)
+![AI](https://img.shields.io/badge/AI-Assisted_Development-512BD4?style=for-the-badge)
+![Quality](https://img.shields.io/badge/Quality-First-2EA043?style=for-the-badge)
 
-- Human-controlled architectural decisions
-- Independent security and quality reviews
-- Evidence-based testing
-- Incremental development
+</div>
+
+CodeHash is my independent software engineering initiative focused on exploring AI-assisted development and building practical business software.
+
+### Engineering Workflow
+
+```mermaid
+flowchart TD
+    A[Requirements Analysis] --> B[Software Architecture]
+    B --> C[UI/UX Design]
+    C --> D[Development]
+    D --> E[Security Review]
+    E --> F[Performance Optimization]
+    F --> G[Quality Assurance]
+    G --> H[Owner Review]
+```
+
+### Engineering Principles
+
+- Human-controlled engineering decisions
 - Maintainable and understandable code
-
----
-
-## Engineering Principles
-
 - Security by design
-- Separation of concerns
-- Maintainable code
-- Database integrity
-- Clear API contracts
-- Continuous learning
-- Human verification of AI-generated code
+- Database integrity and consistency
+- Independent quality and security reviews
+- Evidence-based testing
+- Responsible use of AI agents
 
 ---
 
 ## Currently Expanding My Skills
 
-- Clean Architecture and Vertical Slice Architecture
-- Advanced SQL Server and concurrency
-- Transactions and idempotency
-- Unit and integration testing
-- OWASP application security
-- Performance optimization
-- Docker and CI/CD
-- AI Agent orchestration
+| Area | Focus |
+|---|---|
+| Architecture | Clean Architecture, Vertical Slice |
+| Database Engineering | Concurrency, Transactions, Idempotency |
+| Software Quality | Unit & Integration Testing |
+| Security | OWASP, Secure API Design |
+| Performance | Query Optimization, Caching |
+| DevOps | Docker, CI/CD, Deployment |
+| Artificial Intelligence | AI Agent Orchestration |
 
 ---
 
-## GitHub Activity
+## GitHub Analytics
 
 <div align="center">
 
@@ -205,25 +216,34 @@ Requirements → Architecture → UI/UX → Development → Security → Perform
 
 ---
 
-## Let's Build Something Together
+## Let's Work Together
 
 I'm open to:
 
 - .NET Backend Developer opportunities
-- Freelance backend projects
+- Freelance software development
 - Business management applications
+- Backend API development
 - SaaS product collaborations
-- Long-term software development partnerships
+- Long-term development partnerships
 
-If you have a business problem that needs a software solution, let's discuss your requirements.
+Have a business idea or a software challenge?
+
+**Let's turn your requirements into a practical solution.**
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Contact_Me-Email-0077B6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hashiemjaleel44@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-0077B6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hashiemjaleel44@gmail.com)
 
-[![GitHub](https://img.shields.io/badge/Explore_My_Work-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/hashimCS33)
+[![GitHub](https://img.shields.io/badge/GitHub-Dev_Hashim-181717?style=for-the-badge&logo=github)](https://github.com/hashimCS33)
 
-**Build with purpose. Engineer with quality.**
+---
+
+### Dev Hashim — The Code Architect
+
+**Think. Design. Build.**
+
+![Visitors](https://komarev.com/ghpvc/?username=hashimCS33&color=0077b6&style=flat-square&label=Profile+Views)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:023e8a,100:0077b6&height=120&section=footer" width="100%"/>
 
