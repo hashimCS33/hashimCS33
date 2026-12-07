@@ -10,7 +10,7 @@
 Turning Business Problems into Software Solutions.
 
 ![Location](https://img.shields.io/badge/Location-Iraq-0077B6?style=for-the-badge)
-![Status](https://img.shields.io/badge/Open_to-Work_%26_Projects-2EA043?style=for-the-badge)
+![Status](https://img.shields.io/badge/Available_for-Work_%26_Projects-2EA043?style=for-the-badge)
 ![Focus](https://img.shields.io/badge/Focus-Software_Engineering-512BD4?style=for-the-badge)
 
 [![Contact](https://img.shields.io/badge/Let's_Work_Together-0077B6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hashiemjaleel44@gmail.com)
@@ -23,7 +23,7 @@ Turning Business Problems into Software Solutions.
 
 I'm Hashim, a Computer Science graduate and .NET Backend Developer based in Iraq.
 
-I am passionate about building reliable, maintainable, and secure software that solves real business problems.
+I am passionate about developing reliable, maintainable, and secure software solutions that address real business needs.
 
 My approach combines backend development, software engineering principles, and AI-assisted workflows with human oversight and continuous learning.
 
@@ -32,7 +32,7 @@ My approach combines backend development, software engineering principles, and A
 - Business Applications & SaaS Products
 - Application Security & Data Integrity
 - Creator of the CodeHash initiative
-- Available for employment and freelance opportunities
+- Open to employment, freelance projects, and business collaborations
 
 ---
 
@@ -100,7 +100,9 @@ My approach combines backend development, software engineering principles, and A
 
 A multi-tenant inventory system evolving into a business management platform designed for wholesale companies.
 
-**Implemented capabilities:**
+TradeCore aims to simplify inventory operations, sales, purchases, and financial management through a unified platform.
+
+#### Implemented Capabilities
 
 - Product and warehouse management
 - Tenant-scoped data access
@@ -110,7 +112,7 @@ A multi-tenant inventory system evolving into a business management platform des
 - Relational data integrity
 - Layered REST API architecture
 
-**Product roadmap:**
+#### Product Roadmap
 
 - Sales and purchase invoices
 - Customer and supplier financial ledgers
@@ -118,6 +120,7 @@ A multi-tenant inventory system evolving into a business management platform des
 - Authentication and role-based access control
 - Modern Arabic RTL dashboard
 - Automated testing and security reviews
+- Performance optimization
 
 **Backend:** C# · ASP.NET Core · SQL Server · EF Core
 
@@ -131,10 +134,11 @@ A multi-tenant inventory system evolving into a business management platform des
 
 ![Status](https://img.shields.io/badge/Status-Learning_Project-0077B6?style=flat-square)
 
-A practical backend project exploring Clean Architecture and maintainable software design.
+A practical backend project exploring Clean Architecture, separation of concerns, and maintainable software design.
 
-**Technologies & Concepts:**
+#### Technologies & Concepts
 
+- ASP.NET Core Web API
 - Clean Architecture
 - CQRS
 - MediatR
@@ -142,6 +146,7 @@ A practical backend project exploring Clean Architecture and maintainable softwa
 - FluentValidation
 - Pipeline Behaviors
 - Global Exception Handling
+- Entity Framework Core
 
 [![Repository](https://img.shields.io/badge/View_Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/hashimCS33/ShoolMangementCleanArchitecture)
 
@@ -151,7 +156,7 @@ A practical backend project exploring Clean Architecture and maintainable softwa
 
 <div align="center">
 
-### CODEHASH
+### C O D E H A S H
 
 **Build with Purpose. Engineer with Quality.**
 
@@ -162,6 +167,8 @@ A practical backend project exploring Clean Architecture and maintainable softwa
 </div>
 
 CodeHash is my independent software engineering initiative focused on exploring AI-assisted development and building practical business software.
+
+The goal is to combine software engineering knowledge with multi-agent AI workflows, while maintaining human control, security, and quality.
 
 ### Engineering Workflow
 
@@ -185,6 +192,15 @@ flowchart TD
 - Independent quality and security reviews
 - Evidence-based testing
 - Responsible use of AI agents
+- Incremental software development
+
+---
+
+## Engineering Philosophy
+
+> Good software is not just about writing code. It is about solving problems with reliability, security, and maintainability.
+
+I believe in understanding the problem before writing the solution, making informed architectural decisions, and continuously improving software through testing and feedback.
 
 ---
 
@@ -192,25 +208,25 @@ flowchart TD
 
 | Area | Focus |
 |---|---|
-| Architecture | Clean Architecture, Vertical Slice |
+| Software Architecture | Clean Architecture, Vertical Slice |
 | Database Engineering | Concurrency, Transactions, Idempotency |
 | Software Quality | Unit & Integration Testing |
-| Security | OWASP, Secure API Design |
+| Application Security | OWASP, Secure API Design |
 | Performance | Query Optimization, Caching |
 | DevOps | Docker, CI/CD, Deployment |
 | Artificial Intelligence | AI Agent Orchestration |
 
 ---
 
-## GitHub Analytics
+## GitHub Activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=hashimCS33&show_icons=true&theme=github_dark&hide_border=true" width="48%"/>
+<img src="https://github-stats-extended.vercel.app/api?username=hashimCS33&show_icons=true&theme=github_dark&hide_border=true" width="48%" alt="GitHub Statistics"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hashimCS33&layout=compact&theme=github_dark&hide_border=true" width="40%"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs?username=hashimCS33&layout=compact&theme=github_dark&hide_border=true" width="40%" alt="Most Used Languages"/>
 
-<img src="https://streak-stats.demolab.com?user=hashimCS33&theme=github-dark-blue&hide_border=true" width="70%"/>
+<img src="https://streak-stats.demolab.com?user=hashimCS33&theme=github-dark-blue&hide_border=true" width="70%" alt="GitHub Streak"/>
 
 </div>
 
@@ -224,12 +240,13 @@ I'm open to:
 - Freelance software development
 - Business management applications
 - Backend API development
+- Database development
 - SaaS product collaborations
 - Long-term development partnerships
 
 Have a business idea or a software challenge?
 
-**Let's turn your requirements into a practical solution.**
+**Let's turn your requirements into a practical software solution.**
 
 <div align="center">
 
@@ -242,6 +259,8 @@ Have a business idea or a software challenge?
 ### Dev Hashim — The Code Architect
 
 **Think. Design. Build.**
+
+*Build with Purpose. Engineer with Quality.*
 
 ![Visitors](https://komarev.com/ghpvc/?username=hashimCS33&color=0077b6&style=flat-square&label=Profile+Views)
 
